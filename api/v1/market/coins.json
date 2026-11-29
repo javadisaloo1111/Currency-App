@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-28T20:50:48.401Z",
- "generated_at": "2026-11-28T20:50:48.401Z",
+ "updated_at": "2026-11-29T01:55:13.714Z",
+ "generated_at": "2026-11-29T01:55:13.714Z",
  "is_stale": false,
  "data": [
   {
@@ -16,7 +16,7 @@
    "day_low": 2668100000,
    "prev_price": 2689500000,
    "source": "tgju",
-   "updated_at": "2026-11-28T20:50:48.401Z",
+   "updated_at": "2026-11-29T01:55:13.714Z",
    "is_stale": false
   },
   {
@@ -32,7 +32,7 @@
    "day_low": 2565400000,
    "prev_price": 2604600000,
    "source": "tgju",
-   "updated_at": "2026-11-28T20:50:48.401Z",
+   "updated_at": "2026-11-29T01:55:13.714Z",
    "is_stale": false
   },
   {
@@ -48,7 +48,7 @@
    "day_low": 1417000000,
    "prev_price": 1431400000,
    "source": "tgju",
-   "updated_at": "2026-11-28T20:50:48.401Z",
+   "updated_at": "2026-11-29T01:55:13.714Z",
    "is_stale": false
   },
   {
@@ -64,7 +64,7 @@
    "day_low": 765100000,
    "prev_price": 766900000,
    "source": "tgju",
-   "updated_at": "2026-11-28T20:50:48.401Z",
+   "updated_at": "2026-11-29T01:55:13.714Z",
    "is_stale": false
   },
   {
@@ -80,7 +80,7 @@
    "day_low": 380000000,
    "prev_price": 380000000,
    "source": "tgju",
-   "updated_at": "2026-11-28T20:50:48.401Z",
+   "updated_at": "2026-11-29T01:55:13.714Z",
    "is_stale": false
   }
  ]
