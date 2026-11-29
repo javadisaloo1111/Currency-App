@@ -4,14 +4,14 @@
  "category": "gold",
  "currency": "TOMAN",
  "unit": "گرم",
- "price": 354288000,
- "change": 154000,
- "change_percent": 0.04,
+ "price": 354746000,
+ "change": 612000,
+ "change_percent": 0.17,
  "day_high": 356445000,
- "day_low": 351952000,
+ "day_low": 350874000,
  "prev_price": 354134000,
  "source": "tgju",
- "updated_at": "2026-11-29T10:00:09.686Z",
+ "updated_at": "2026-11-29T18:39:22.785Z",
  "is_stale": false,
- "generated_at": "2026-11-29T10:00:09.686Z"
+ "generated_at": "2026-11-29T18:39:22.785Z"
 }

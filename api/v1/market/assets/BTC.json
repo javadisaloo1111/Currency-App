@@ -4,14 +4,14 @@
  "category": "crypto",
  "currency": "TOMAN",
  "unit": "بیت‌کوین",
- "price": 175530725000,
- "change": -1524247000,
- "change_percent": -0.87,
- "day_high": 177825161000,
- "day_low": 175151768000,
+ "price": 181361847000,
+ "change": 4306875000,
+ "change_percent": 2.43,
+ "day_high": 182097405000,
+ "day_low": 174670796000,
  "prev_price": 177054972000,
  "source": "tgju",
- "updated_at": "2026-11-29T10:00:09.686Z",
+ "updated_at": "2026-11-29T18:39:22.785Z",
  "is_stale": false,
- "generated_at": "2026-11-29T10:00:09.686Z"
+ "generated_at": "2026-11-29T18:39:22.785Z"
 }

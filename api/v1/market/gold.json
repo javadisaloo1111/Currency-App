@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-29T10:00:09.686Z",
- "generated_at": "2026-11-29T10:00:09.686Z",
+ "updated_at": "2026-11-29T18:39:22.785Z",
+ "generated_at": "2026-11-29T18:39:22.785Z",
  "is_stale": false,
  "data": [
   {
@@ -9,14 +9,14 @@
    "category": "gold",
    "currency": "TOMAN",
    "unit": "گرم",
-   "price": 265719000,
-   "change": 116000,
-   "change_percent": 0.04,
+   "price": 266062000,
+   "change": 459000,
+   "change_percent": 0.17,
    "day_high": 267337000,
-   "day_low": 263966000,
+   "day_low": 263158000,
    "prev_price": 265603000,
    "source": "tgju",
-   "updated_at": "2026-11-29T10:00:09.686Z",
+   "updated_at": "2026-11-29T18:39:22.785Z",
    "is_stale": false
   },
   {
@@ -25,14 +25,14 @@
    "category": "gold",
    "currency": "TOMAN",
    "unit": "گرم",
-   "price": 354288000,
-   "change": 154000,
-   "change_percent": 0.04,
+   "price": 354746000,
+   "change": 612000,
+   "change_percent": 0.17,
    "day_high": 356445000,
-   "day_low": 351952000,
+   "day_low": 350874000,
    "prev_price": 354134000,
    "source": "tgju",
-   "updated_at": "2026-11-29T10:00:09.686Z",
+   "updated_at": "2026-11-29T18:39:22.785Z",
    "is_stale": false
   },
   {
@@ -41,14 +41,14 @@
    "category": "gold",
    "currency": "TOMAN",
    "unit": "مثقال",
-   "price": 1150970000,
-   "change": 490000,
-   "change_percent": 0.04,
+   "price": 1152460000,
+   "change": 1980000,
+   "change_percent": 0.17,
    "day_high": 1158050000,
-   "day_low": 1143450000,
+   "day_low": 1139950000,
    "prev_price": 1150480000,
    "source": "tgju",
-   "updated_at": "2026-11-29T10:00:09.686Z",
+   "updated_at": "2026-11-29T18:39:22.785Z",
    "is_stale": false
   },
   {
@@ -57,14 +57,14 @@
    "category": "gold",
    "currency": "TOMAN",
    "unit": "انس",
-   "price": 10899426431,
+   "price": 10894616285,
    "change": 0,
    "change_percent": 0,
-   "day_high": 11019246692,
-   "day_low": 10643185748,
-   "prev_price": 10899426431,
+   "day_high": 11014383667,
+   "day_low": 10638488686,
+   "prev_price": 10894616285,
    "source": "tgju+toman",
-   "updated_at": "2026-11-29T10:00:09.686Z",
+   "updated_at": "2026-11-29T18:39:22.785Z",
    "is_stale": false
   }
  ]
