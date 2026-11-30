@@ -4,14 +4,14 @@
  "category": "gold",
  "currency": "TOMAN",
  "unit": "مثقال",
- "price": 1152460000,
- "change": 0,
- "change_percent": 0,
- "day_high": 1158050000,
- "day_low": 1139950000,
+ "price": 1131780000,
+ "change": -20680000,
+ "change_percent": -1.83,
+ "day_high": 1136850000,
+ "day_low": 1126450000,
  "prev_price": 1152460000,
  "source": "tgju",
- "updated_at": "2026-11-30T00:49:51.903Z",
+ "updated_at": "2026-11-30T09:13:47.005Z",
  "is_stale": false,
- "generated_at": "2026-11-30T00:49:51.903Z"
+ "generated_at": "2026-11-30T09:13:47.005Z"
 }
