@@ -4,14 +4,14 @@
  "category": "coin",
  "currency": "TOMAN",
  "unit": "عدد",
- "price": 2539850000,
- "change": -50000,
- "change_percent": 0,
- "day_high": 2540100000,
- "day_low": 2539700000,
- "prev_price": 2539900000,
+ "price": 2610000000,
+ "change": 32600000,
+ "change_percent": 1.26,
+ "day_high": 2610200000,
+ "day_low": 2599700000,
+ "prev_price": 2577400000,
  "source": "tgju",
- "updated_at": "2026-12-02T09:08:52.863Z",
+ "updated_at": "2026-12-03T11:36:02.105Z",
  "is_stale": false,
- "generated_at": "2026-12-02T09:08:52.863Z"
+ "generated_at": "2026-12-03T11:36:02.105Z"
 }

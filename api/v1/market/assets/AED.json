@@ -4,14 +4,14 @@
  "category": "currency",
  "currency": "TOMAN",
  "unit": "درهم",
- "price": 812280,
- "change": 6480,
- "change_percent": 0.8,
- "day_high": 812350,
- "day_low": 806250,
- "prev_price": 805800,
+ "price": 825050,
+ "change": 10380,
+ "change_percent": 1.27,
+ "day_high": 826430,
+ "day_low": 815480,
+ "prev_price": 814670,
  "source": "tgju",
- "updated_at": "2026-12-02T09:08:52.863Z",
+ "updated_at": "2026-12-03T11:36:02.105Z",
  "is_stale": false,
- "generated_at": "2026-12-02T09:08:52.863Z"
+ "generated_at": "2026-12-03T11:36:02.105Z"
 }
