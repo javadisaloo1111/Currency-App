@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06T19:10:40.860Z",
- "generated_at": "2026-12-06T19:10:40.860Z",
+ "updated_at": "2026-12-07T01:17:32.135Z",
+ "generated_at": "2026-12-07T01:17:32.135Z",
  "is_stale": false,
  "data": [
   {
@@ -10,13 +10,13 @@
    "currency": "TOMAN",
    "unit": "گرم",
    "price": 260984000,
-   "change": -515000,
-   "change_percent": -0.2,
+   "change": 0,
+   "change_percent": 0,
    "day_high": 262835000,
    "day_low": 258195000,
-   "prev_price": 261499000,
+   "prev_price": 260984000,
    "source": "tgju",
-   "updated_at": "2026-12-06T19:10:40.860Z",
+   "updated_at": "2026-12-07T01:17:32.135Z",
    "is_stale": false
   },
   {
@@ -26,13 +26,13 @@
    "currency": "TOMAN",
    "unit": "گرم",
    "price": 347975000,
-   "change": -686000,
-   "change_percent": -0.2,
+   "change": 0,
+   "change_percent": 0,
    "day_high": 350443000,
    "day_low": 344257000,
-   "prev_price": 348661000,
+   "prev_price": 347975000,
    "source": "tgju",
-   "updated_at": "2026-12-06T19:10:40.860Z",
+   "updated_at": "2026-12-07T01:17:32.135Z",
    "is_stale": false
   },
   {
@@ -41,14 +41,14 @@
    "category": "gold",
    "currency": "TOMAN",
    "unit": "مثقال",
-   "price": 1130550000,
-   "change": -2280000,
-   "change_percent": -0.2,
+   "price": 1130470000,
+   "change": 0,
+   "change_percent": 0,
    "day_high": 1138550000,
    "day_low": 1118450000,
-   "prev_price": 1132830000,
+   "prev_price": 1130470000,
    "source": "tgju",
-   "updated_at": "2026-12-06T19:10:40.860Z",
+   "updated_at": "2026-12-07T01:17:32.135Z",
    "is_stale": false
   },
   {
@@ -57,14 +57,14 @@
    "category": "gold",
    "currency": "TOMAN",
    "unit": "انس",
-   "price": 11139638600,
-   "change": 0,
-   "change_percent": 0,
-   "day_high": 11139638600,
-   "day_low": 11091230900,
-   "prev_price": 11139638600,
+   "price": 11069574750,
+   "change": -36650250,
+   "change_percent": -0.33,
+   "day_high": 11176044750,
+   "day_low": 11069574750,
+   "prev_price": 11106225000,
    "source": "tgju+toman",
-   "updated_at": "2026-12-06T19:10:40.860Z",
+   "updated_at": "2026-12-07T01:17:32.135Z",
    "is_stale": false
   }
  ]

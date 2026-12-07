@@ -4,14 +4,14 @@
  "category": "crypto",
  "currency": "TOMAN",
  "unit": "تتر",
- "price": 3013920,
- "change": 1570,
- "change_percent": 0.05,
+ "price": 3004920,
+ "change": 0,
+ "change_percent": 0,
  "day_high": 3020100,
  "day_low": 2984400,
- "prev_price": 3012350,
+ "prev_price": 3004920,
  "source": "tgju",
- "updated_at": "2026-12-06T19:10:40.860Z",
+ "updated_at": "2026-12-07T01:17:32.135Z",
  "is_stale": false,
- "generated_at": "2026-12-06T19:10:40.860Z"
+ "generated_at": "2026-12-07T01:17:32.135Z"
 }
