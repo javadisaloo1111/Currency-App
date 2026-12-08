@@ -4,14 +4,14 @@
  "category": "currency",
  "currency": "TOMAN",
  "unit": "یوان",
- "price": 444000,
- "change": 1200,
- "change_percent": 0.27,
+ "price": 438600,
+ "change": 0,
+ "change_percent": 0,
  "day_high": 444800,
- "day_low": 442500,
- "prev_price": 442800,
+ "day_low": 438300,
+ "prev_price": 438600,
  "source": "tgju",
- "updated_at": "2026-12-08T08:40:09.667Z",
+ "updated_at": "2026-12-08T20:56:33.544Z",
  "is_stale": false,
- "generated_at": "2026-12-08T08:40:09.667Z"
+ "generated_at": "2026-12-08T20:56:33.544Z"
 }
