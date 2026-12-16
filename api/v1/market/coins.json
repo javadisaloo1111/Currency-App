@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T07:46:50.721Z",
- "generated_at": "2026-12-16T07:46:50.721Z",
+ "updated_at": "2026-12-16T18:27:17.203Z",
+ "generated_at": "2026-12-16T18:27:17.203Z",
  "is_stale": false,
  "data": [
   {
@@ -9,14 +9,14 @@
    "category": "coin",
    "currency": "TOMAN",
    "unit": "عدد",
-   "price": 2550750000,
-   "change": 51100000,
-   "change_percent": 2.04,
-   "day_high": 2552100000,
-   "day_low": 2546600000,
+   "price": 2536650000,
+   "change": 37000000,
+   "change_percent": 1.48,
+   "day_high": 2559800000,
+   "day_low": 2535100000,
    "prev_price": 2499650000,
    "source": "tgju",
-   "updated_at": "2026-12-16T07:46:50.721Z",
+   "updated_at": "2026-12-16T18:27:17.203Z",
    "is_stale": false
   },
   {
@@ -25,14 +25,14 @@
    "category": "coin",
    "currency": "TOMAN",
    "unit": "عدد",
-   "price": 2487000000,
-   "change": 46900000,
-   "change_percent": 1.92,
-   "day_high": 2487000000,
+   "price": 2478600000,
+   "change": 38500000,
+   "change_percent": 1.58,
+   "day_high": 2493300000,
    "day_low": 2472600000,
    "prev_price": 2440100000,
    "source": "tgju",
-   "updated_at": "2026-12-16T07:46:50.721Z",
+   "updated_at": "2026-12-16T18:27:17.203Z",
    "is_stale": false
   },
   {
@@ -41,14 +41,14 @@
    "category": "coin",
    "currency": "TOMAN",
    "unit": "عدد",
-   "price": 1333400000,
-   "change": 30300000,
-   "change_percent": 2.33,
-   "day_high": 1333400000,
-   "day_low": 1328400000,
+   "price": 1321700000,
+   "change": 18600000,
+   "change_percent": 1.43,
+   "day_high": 1334700000,
+   "day_low": 1321700000,
    "prev_price": 1303100000,
    "source": "tgju",
-   "updated_at": "2026-12-16T07:46:50.721Z",
+   "updated_at": "2026-12-16T18:27:17.203Z",
    "is_stale": false
   },
   {
@@ -57,14 +57,14 @@
    "category": "coin",
    "currency": "TOMAN",
    "unit": "عدد",
-   "price": 722700000,
-   "change": 16700000,
-   "change_percent": 2.37,
-   "day_high": 723500000,
-   "day_low": 722700000,
+   "price": 721300000,
+   "change": 15300000,
+   "change_percent": 2.17,
+   "day_high": 723900000,
+   "day_low": 716700000,
    "prev_price": 706000000,
    "source": "tgju",
-   "updated_at": "2026-12-16T07:46:50.721Z",
+   "updated_at": "2026-12-16T18:27:17.203Z",
    "is_stale": false
   },
   {
@@ -80,7 +80,7 @@
    "day_low": 360000000,
    "prev_price": 360000000,
    "source": "tgju",
-   "updated_at": "2026-12-16T07:46:50.721Z",
+   "updated_at": "2026-12-16T18:27:17.203Z",
    "is_stale": false
   }
  ]
