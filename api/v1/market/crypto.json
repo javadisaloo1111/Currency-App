@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17T00:32:24.526Z",
- "generated_at": "2026-12-17T00:32:24.526Z",
+ "updated_at": "2026-12-17T06:35:46.284Z",
+ "generated_at": "2026-12-17T06:35:46.284Z",
  "is_stale": false,
  "data": [
   {
@@ -16,7 +16,7 @@
    "day_low": 2903370,
    "prev_price": 2968900,
    "source": "tgju",
-   "updated_at": "2026-12-17T00:32:24.526Z",
+   "updated_at": "2026-12-17T06:35:46.284Z",
    "is_stale": false
   },
   {
@@ -25,14 +25,14 @@
    "category": "crypto",
    "currency": "TOMAN",
    "unit": "بیت‌کوین",
-   "price": 131109058000,
-   "change": 1168529000,
-   "change_percent": 0.9,
-   "day_high": 131347194000,
+   "price": 133811084000,
+   "change": 3870555000,
+   "change_percent": 2.98,
+   "day_high": 134467092000,
    "day_low": 129973647000,
    "prev_price": 129940529000,
    "source": "tgju",
-   "updated_at": "2026-12-17T00:32:24.526Z",
+   "updated_at": "2026-12-17T06:35:46.284Z",
    "is_stale": false
   }
  ]
