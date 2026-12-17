@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17T13:45:44.172Z",
- "generated_at": "2026-12-17T13:45:44.172Z",
+ "updated_at": "2026-12-17T18:42:04.014Z",
+ "generated_at": "2026-12-17T18:42:04.014Z",
  "is_stale": false,
  "data": [
   {
@@ -16,7 +16,7 @@
    "day_low": 250462000,
    "prev_price": 250577000,
    "source": "tgju",
-   "updated_at": "2026-12-17T13:45:44.172Z",
+   "updated_at": "2026-12-17T18:42:04.014Z",
    "is_stale": false
   },
   {
@@ -32,7 +32,7 @@
    "day_low": 333945000,
    "prev_price": 334099000,
    "source": "tgju",
-   "updated_at": "2026-12-17T13:45:44.172Z",
+   "updated_at": "2026-12-17T18:42:04.014Z",
    "is_stale": false
   },
   {
@@ -48,7 +48,7 @@
    "day_low": 1084950000,
    "prev_price": 1085550000,
    "source": "tgju",
-   "updated_at": "2026-12-17T13:45:44.172Z",
+   "updated_at": "2026-12-17T18:42:04.014Z",
    "is_stale": false
   },
   {
@@ -57,14 +57,14 @@
    "category": "gold",
    "currency": "TOMAN",
    "unit": "انس",
-   "price": 10555891950,
-   "change": 106033650,
-   "change_percent": 1.01,
-   "day_high": 10587521550,
+   "price": 10621615050,
+   "change": 171756750,
+   "change_percent": 1.64,
+   "day_high": 10654218750,
    "day_low": 10454184450,
    "prev_price": 10449858300,
    "source": "tgju+toman",
-   "updated_at": "2026-12-17T13:45:44.172Z",
+   "updated_at": "2026-12-17T18:42:04.014Z",
    "is_stale": false
   }
  ]
