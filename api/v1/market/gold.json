@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17T18:42:04.014Z",
- "generated_at": "2026-12-17T18:42:04.014Z",
+ "updated_at": "2026-12-17T22:34:44.924Z",
+ "generated_at": "2026-12-17T22:34:44.924Z",
  "is_stale": false,
  "data": [
   {
@@ -10,13 +10,13 @@
    "currency": "TOMAN",
    "unit": "گرم",
    "price": 251408000,
-   "change": 831000,
-   "change_percent": 0.33,
+   "change": 0,
+   "change_percent": 0,
    "day_high": 253370000,
    "day_low": 250462000,
-   "prev_price": 250577000,
+   "prev_price": 251408000,
    "source": "tgju",
-   "updated_at": "2026-12-17T18:42:04.014Z",
+   "updated_at": "2026-12-17T22:34:44.924Z",
    "is_stale": false
   },
   {
@@ -26,13 +26,13 @@
    "currency": "TOMAN",
    "unit": "گرم",
    "price": 335207000,
-   "change": 1108000,
-   "change_percent": 0.33,
+   "change": 0,
+   "change_percent": 0,
    "day_high": 337824000,
    "day_low": 333945000,
-   "prev_price": 334099000,
+   "prev_price": 335207000,
    "source": "tgju",
-   "updated_at": "2026-12-17T18:42:04.014Z",
+   "updated_at": "2026-12-17T22:34:44.924Z",
    "is_stale": false
   },
   {
@@ -42,13 +42,13 @@
    "currency": "TOMAN",
    "unit": "مثقال",
    "price": 1088990000,
-   "change": 3440000,
-   "change_percent": 0.32,
+   "change": 0,
+   "change_percent": 0,
    "day_high": 1097550000,
    "day_low": 1084950000,
-   "prev_price": 1085550000,
+   "prev_price": 1088990000,
    "source": "tgju",
-   "updated_at": "2026-12-17T18:42:04.014Z",
+   "updated_at": "2026-12-17T22:34:44.924Z",
    "is_stale": false
   },
   {
@@ -57,14 +57,14 @@
    "category": "gold",
    "currency": "TOMAN",
    "unit": "انس",
-   "price": 10621615050,
-   "change": 171756750,
-   "change_percent": 1.64,
-   "day_high": 10654218750,
-   "day_low": 10454184450,
-   "prev_price": 10449858300,
+   "price": 10582851600,
+   "change": -42487950,
+   "change_percent": -0.4,
+   "day_high": 10635710850,
+   "day_low": 10580702850,
+   "prev_price": 10625339550,
    "source": "tgju+toman",
-   "updated_at": "2026-12-17T18:42:04.014Z",
+   "updated_at": "2026-12-17T22:34:44.924Z",
    "is_stale": false
   }
  ]

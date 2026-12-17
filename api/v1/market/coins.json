@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17T18:42:04.014Z",
- "generated_at": "2026-12-17T18:42:04.014Z",
+ "updated_at": "2026-12-17T22:34:44.924Z",
+ "generated_at": "2026-12-17T22:34:44.924Z",
  "is_stale": false,
  "data": [
   {
@@ -10,13 +10,13 @@
    "currency": "TOMAN",
    "unit": "عدد",
    "price": 2539750000,
-   "change": 3100000,
-   "change_percent": 0.12,
+   "change": 0,
+   "change_percent": 0,
    "day_high": 2554500000,
    "day_low": 2535800000,
-   "prev_price": 2536650000,
+   "prev_price": 2539750000,
    "source": "tgju",
-   "updated_at": "2026-12-17T18:42:04.014Z",
+   "updated_at": "2026-12-17T22:34:44.924Z",
    "is_stale": false
   },
   {
@@ -26,13 +26,13 @@
    "currency": "TOMAN",
    "unit": "عدد",
    "price": 2486000000,
-   "change": 7400000,
-   "change_percent": 0.3,
+   "change": 0,
+   "change_percent": 0,
    "day_high": 2489400000,
    "day_low": 2479600000,
-   "prev_price": 2478600000,
+   "prev_price": 2486000000,
    "source": "tgju",
-   "updated_at": "2026-12-17T18:42:04.014Z",
+   "updated_at": "2026-12-17T22:34:44.924Z",
    "is_stale": false
   },
   {
@@ -42,13 +42,13 @@
    "currency": "TOMAN",
    "unit": "عدد",
    "price": 1329800000,
-   "change": 8100000,
-   "change_percent": 0.61,
+   "change": 0,
+   "change_percent": 0,
    "day_high": 1329800000,
    "day_low": 1320300000,
-   "prev_price": 1321700000,
+   "prev_price": 1329800000,
    "source": "tgju",
-   "updated_at": "2026-12-17T18:42:04.014Z",
+   "updated_at": "2026-12-17T22:34:44.924Z",
    "is_stale": false
   },
   {
@@ -58,13 +58,13 @@
    "currency": "TOMAN",
    "unit": "عدد",
    "price": 718900000,
-   "change": -2400000,
-   "change_percent": -0.33,
+   "change": 0,
+   "change_percent": 0,
    "day_high": 722000000,
    "day_low": 718200000,
-   "prev_price": 721300000,
+   "prev_price": 718900000,
    "source": "tgju",
-   "updated_at": "2026-12-17T18:42:04.014Z",
+   "updated_at": "2026-12-17T22:34:44.924Z",
    "is_stale": false
   },
   {
@@ -80,7 +80,7 @@
    "day_low": 360000000,
    "prev_price": 360000000,
    "source": "tgju",
-   "updated_at": "2026-12-17T18:42:04.014Z",
+   "updated_at": "2026-12-17T22:34:44.924Z",
    "is_stale": false
   }
  ]
