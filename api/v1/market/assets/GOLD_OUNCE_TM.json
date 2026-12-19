@@ -5,13 +5,13 @@
  "currency": "TOMAN",
  "unit": "انس",
  "price": 10506773750,
- "change": 1207500,
- "change_percent": 0.01,
+ "change": 0,
+ "change_percent": 0,
  "day_high": 10516980000,
  "day_low": 10494411250,
- "prev_price": 10505566250,
+ "prev_price": 10506773750,
  "source": "tgju+toman",
- "updated_at": "2026-12-19T17:42:32.877Z",
+ "updated_at": "2026-12-19T20:36:02.430Z",
  "is_stale": false,
- "generated_at": "2026-12-19T17:42:32.877Z"
+ "generated_at": "2026-12-19T20:36:02.430Z"
 }

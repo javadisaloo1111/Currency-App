@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T17:42:32.877Z",
- "generated_at": "2026-12-19T17:42:32.877Z",
+ "updated_at": "2026-12-19T20:36:02.430Z",
+ "generated_at": "2026-12-19T20:36:02.430Z",
  "is_stale": false,
  "data": [
   {
@@ -10,13 +10,13 @@
    "currency": "TOMAN",
    "unit": "عدد",
    "price": 2516600000,
-   "change": -23150000,
-   "change_percent": -0.92,
+   "change": 0,
+   "change_percent": 0,
    "day_high": 2560300000,
    "day_low": 2516500000,
-   "prev_price": 2539750000,
+   "prev_price": 2516600000,
    "source": "tgju",
-   "updated_at": "2026-12-19T17:42:32.877Z",
+   "updated_at": "2026-12-19T20:36:02.430Z",
    "is_stale": false
   },
   {
@@ -26,13 +26,13 @@
    "currency": "TOMAN",
    "unit": "عدد",
    "price": 2474100000,
-   "change": -11900000,
-   "change_percent": -0.48,
+   "change": 0,
+   "change_percent": 0,
    "day_high": 2495400000,
    "day_low": 2470100000,
-   "prev_price": 2486000000,
+   "prev_price": 2474100000,
    "source": "tgju",
-   "updated_at": "2026-12-19T17:42:32.877Z",
+   "updated_at": "2026-12-19T20:36:02.430Z",
    "is_stale": false
   },
   {
@@ -42,13 +42,13 @@
    "currency": "TOMAN",
    "unit": "عدد",
    "price": 1306100000,
-   "change": -23700000,
-   "change_percent": -1.81,
+   "change": 0,
+   "change_percent": 0,
    "day_high": 1326700000,
    "day_low": 1306100000,
-   "prev_price": 1329800000,
+   "prev_price": 1306100000,
    "source": "tgju",
-   "updated_at": "2026-12-19T17:42:32.877Z",
+   "updated_at": "2026-12-19T20:36:02.430Z",
    "is_stale": false
   },
   {
@@ -58,13 +58,13 @@
    "currency": "TOMAN",
    "unit": "عدد",
    "price": 716200000,
-   "change": -2700000,
-   "change_percent": -0.38,
+   "change": 0,
+   "change_percent": 0,
    "day_high": 728900000,
    "day_low": 715000000,
-   "prev_price": 718900000,
+   "prev_price": 716200000,
    "source": "tgju",
-   "updated_at": "2026-12-19T17:42:32.877Z",
+   "updated_at": "2026-12-19T20:36:02.430Z",
    "is_stale": false
   },
   {
@@ -74,13 +74,13 @@
    "currency": "TOMAN",
    "unit": "عدد",
    "price": 369900000,
-   "change": 9900000,
-   "change_percent": 2.75,
+   "change": 0,
+   "change_percent": 0,
    "day_high": 370000000,
    "day_low": 360000000,
-   "prev_price": 360000000,
+   "prev_price": 369900000,
    "source": "tgju",
-   "updated_at": "2026-12-19T17:42:32.877Z",
+   "updated_at": "2026-12-19T20:36:02.430Z",
    "is_stale": false
   }
  ]
