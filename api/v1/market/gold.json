@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T13:11:16.843Z",
- "generated_at": "2026-12-19T13:11:16.843Z",
+ "updated_at": "2026-12-19T17:42:32.877Z",
+ "generated_at": "2026-12-19T17:42:32.877Z",
  "is_stale": false,
  "data": [
   {
@@ -9,14 +9,14 @@
    "category": "gold",
    "currency": "TOMAN",
    "unit": "گرم",
-   "price": 252606000,
-   "change": 1198000,
-   "change_percent": 0.48,
+   "price": 252027000,
+   "change": 619000,
+   "change_percent": 0.25,
    "day_high": 255333000,
    "day_low": 251394000,
    "prev_price": 251408000,
    "source": "tgju",
-   "updated_at": "2026-12-19T13:11:16.843Z",
+   "updated_at": "2026-12-19T17:42:32.877Z",
    "is_stale": false
   },
   {
@@ -25,14 +25,14 @@
    "category": "gold",
    "currency": "TOMAN",
    "unit": "گرم",
-   "price": 336805000,
-   "change": 1598000,
-   "change_percent": 0.48,
+   "price": 336032000,
+   "change": 825000,
+   "change_percent": 0.25,
    "day_high": 340440000,
    "day_low": 335189000,
    "prev_price": 335207000,
    "source": "tgju",
-   "updated_at": "2026-12-19T13:11:16.843Z",
+   "updated_at": "2026-12-19T17:42:32.877Z",
    "is_stale": false
   },
   {
@@ -41,14 +41,14 @@
    "category": "gold",
    "currency": "TOMAN",
    "unit": "مثقال",
-   "price": 1094150000,
-   "change": 5160000,
-   "change_percent": 0.47,
+   "price": 1091750000,
+   "change": 2760000,
+   "change_percent": 0.25,
    "day_high": 1106050000,
-   "day_low": 1091950000,
+   "day_low": 1089950000,
    "prev_price": 1088990000,
    "source": "tgju",
-   "updated_at": "2026-12-19T13:11:16.843Z",
+   "updated_at": "2026-12-19T17:42:32.877Z",
    "is_stale": false
   },
   {
@@ -57,14 +57,14 @@
    "category": "gold",
    "currency": "TOMAN",
    "unit": "انس",
-   "price": 10500195596,
-   "change": 1206744,
+   "price": 10506773750,
+   "change": 1207500,
    "change_percent": 0.01,
-   "day_high": 10510395456,
-   "day_low": 10487840836,
-   "prev_price": 10498988852,
+   "day_high": 10516980000,
+   "day_low": 10494411250,
+   "prev_price": 10505566250,
    "source": "tgju+toman",
-   "updated_at": "2026-12-19T13:11:16.843Z",
+   "updated_at": "2026-12-19T17:42:32.877Z",
    "is_stale": false
   }
  ]
