@@ -5,13 +5,13 @@
  "currency": "TOMAN",
  "unit": "گرم",
  "price": 331175000,
- "change": -4857000,
- "change_percent": -1.47,
+ "change": 0,
+ "change_percent": 0,
  "day_high": 336128000,
  "day_low": 331061000,
- "prev_price": 336032000,
+ "prev_price": 331175000,
  "source": "tgju",
- "updated_at": "2026-12-20T19:08:38.171Z",
+ "updated_at": "2026-12-20T22:23:00.714Z",
  "is_stale": false,
- "generated_at": "2026-12-20T19:08:38.171Z"
+ "generated_at": "2026-12-20T22:23:00.714Z"
 }
