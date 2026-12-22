@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22T11:58:04.877Z",
- "generated_at": "2026-12-22T11:58:04.877Z",
+ "updated_at": "2026-12-22T19:08:22.400Z",
+ "generated_at": "2026-12-22T19:08:22.400Z",
  "is_stale": false,
  "data": [
   {
@@ -16,7 +16,7 @@
    "day_low": 2889000,
    "prev_price": 2900900,
    "source": "tgju",
-   "updated_at": "2026-12-22T11:58:04.877Z",
+   "updated_at": "2026-12-22T19:08:22.400Z",
    "is_stale": false
   },
   {
@@ -25,14 +25,14 @@
    "category": "currency",
    "currency": "TOMAN",
    "unit": "یورو",
-   "price": 3107300,
-   "change": -3400,
-   "change_percent": -0.11,
+   "price": 3107000,
+   "change": -3700,
+   "change_percent": -0.12,
    "day_high": 3121100,
-   "day_low": 3106600,
+   "day_low": 3103900,
    "prev_price": 3110700,
    "source": "tgju",
-   "updated_at": "2026-12-22T11:58:04.877Z",
+   "updated_at": "2026-12-22T19:08:22.400Z",
    "is_stale": false
   },
   {
@@ -41,14 +41,14 @@
    "category": "currency",
    "currency": "TOMAN",
    "unit": "پوند",
-   "price": 3709000,
-   "change": 3300,
-   "change_percent": 0.09,
+   "price": 3707200,
+   "change": 1500,
+   "change_percent": 0.04,
    "day_high": 3717000,
    "day_low": 3704100,
    "prev_price": 3705700,
    "source": "tgju",
-   "updated_at": "2026-12-22T11:58:04.877Z",
+   "updated_at": "2026-12-22T19:08:22.400Z",
    "is_stale": false
   },
   {
@@ -61,10 +61,10 @@
    "change": 10,
    "change_percent": 0,
    "day_high": 793190,
-   "day_low": 790360,
+   "day_low": 789820,
    "prev_price": 790920,
    "source": "tgju",
-   "updated_at": "2026-12-22T11:58:04.877Z",
+   "updated_at": "2026-12-22T19:08:22.400Z",
    "is_stale": false
   },
   {
@@ -80,7 +80,7 @@
    "day_low": 56200,
    "prev_price": 56300,
    "source": "tgju",
-   "updated_at": "2026-12-22T11:58:04.877Z",
+   "updated_at": "2026-12-22T19:08:22.400Z",
    "is_stale": false
   },
   {
@@ -89,14 +89,14 @@
    "category": "currency",
    "currency": "TOMAN",
    "unit": "یوان",
-   "price": 432700,
-   "change": 300,
-   "change_percent": 0.07,
+   "price": 432400,
+   "change": 0,
+   "change_percent": 0,
    "day_high": 433600,
-   "day_low": 432100,
+   "day_low": 431800,
    "prev_price": 432400,
    "source": "tgju",
-   "updated_at": "2026-12-22T11:58:04.877Z",
+   "updated_at": "2026-12-22T19:08:22.400Z",
    "is_stale": false
   },
   {
@@ -105,14 +105,14 @@
    "category": "currency",
    "currency": "TOMAN",
    "unit": "فرانک",
-   "price": 3355400,
-   "change": 1500,
-   "change_percent": 0.04,
+   "price": 3355700,
+   "change": 1800,
+   "change_percent": 0.05,
    "day_high": 3366100,
    "day_low": 3349800,
    "prev_price": 3353900,
    "source": "tgju",
-   "updated_at": "2026-12-22T11:58:04.877Z",
+   "updated_at": "2026-12-22T19:08:22.400Z",
    "is_stale": false
   }
  ]
