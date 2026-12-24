@@ -4,14 +4,14 @@
  "category": "currency",
  "currency": "TOMAN",
  "unit": "فرانک",
- "price": 3354100,
- "change": -1600,
- "change_percent": -0.05,
+ "price": 3362500,
+ "change": 6800,
+ "change_percent": 0.2,
  "day_high": 3365300,
- "day_low": 3352600,
+ "day_low": 3350900,
  "prev_price": 3355700,
  "source": "tgju",
- "updated_at": "2026-12-24T10:04:07.384Z",
+ "updated_at": "2026-12-24T17:14:08.748Z",
  "is_stale": false,
- "generated_at": "2026-12-24T10:04:07.384Z"
+ "generated_at": "2026-12-24T17:14:08.748Z"
 }
