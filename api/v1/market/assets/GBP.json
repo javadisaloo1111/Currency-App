@@ -4,14 +4,14 @@
  "category": "currency",
  "currency": "TOMAN",
  "unit": "پوند",
- "price": 3692200,
- "change": -20500,
- "change_percent": -0.56,
+ "price": 3672000,
+ "change": -40700,
+ "change_percent": -1.11,
  "day_high": 3701500,
- "day_low": 3685700,
+ "day_low": 3669000,
  "prev_price": 3712700,
  "source": "tgju",
- "updated_at": "2026-12-26T08:21:20.087Z",
+ "updated_at": "2026-12-26T15:08:11.012Z",
  "is_stale": false,
- "generated_at": "2026-12-26T08:21:20.087Z"
+ "generated_at": "2026-12-26T15:08:11.012Z"
 }
