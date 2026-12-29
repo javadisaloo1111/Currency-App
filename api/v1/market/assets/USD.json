@@ -4,14 +4,14 @@
  "category": "currency",
  "currency": "TOMAN",
  "unit": "دلار",
- "price": 2923900,
- "change": 28900,
- "change_percent": 1,
+ "price": 2907000,
+ "change": 12000,
+ "change_percent": 0.41,
  "day_high": 2925000,
- "day_low": 2914000,
+ "day_low": 2897000,
  "prev_price": 2895000,
  "source": "tgju",
- "updated_at": "2026-12-29T08:53:10.111Z",
+ "updated_at": "2026-12-29T17:00:10.296Z",
  "is_stale": false,
- "generated_at": "2026-12-29T08:53:10.111Z"
+ "generated_at": "2026-12-29T17:00:10.296Z"
 }
