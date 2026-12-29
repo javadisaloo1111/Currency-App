@@ -5,13 +5,13 @@
  "currency": "TOMAN",
  "unit": "مثقال",
  "price": 1092120000,
- "change": 21910000,
- "change_percent": 2.05,
+ "change": 0,
+ "change_percent": 0,
  "day_high": 1107950000,
  "day_low": 1089950000,
- "prev_price": 1070210000,
+ "prev_price": 1092120000,
  "source": "tgju",
- "updated_at": "2026-12-29T17:00:10.296Z",
+ "updated_at": "2026-12-29T22:40:27.927Z",
  "is_stale": false,
- "generated_at": "2026-12-29T17:00:10.296Z"
+ "generated_at": "2026-12-29T22:40:27.927Z"
 }
