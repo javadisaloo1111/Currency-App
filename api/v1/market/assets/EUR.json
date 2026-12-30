@@ -4,14 +4,14 @@
  "category": "currency",
  "currency": "TOMAN",
  "unit": "یورو",
- "price": 3126600,
- "change": 6500,
- "change_percent": 0.21,
- "day_high": 3129300,
+ "price": 3129100,
+ "change": 9000,
+ "change_percent": 0.29,
+ "day_high": 3131000,
  "day_low": 3110200,
  "prev_price": 3120100,
  "source": "tgju",
- "updated_at": "2026-12-30T10:37:32.885Z",
+ "updated_at": "2026-12-30T18:03:02.880Z",
  "is_stale": false,
- "generated_at": "2026-12-30T10:37:32.885Z"
+ "generated_at": "2026-12-30T18:03:02.880Z"
 }
