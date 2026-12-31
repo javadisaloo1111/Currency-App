@@ -4,14 +4,14 @@
  "category": "gold",
  "currency": "TOMAN",
  "unit": "انس",
- "price": 10482059000,
- "change": 127349650,
- "change_percent": 1.23,
- "day_high": 10490629200,
- "day_low": 10323510300,
- "prev_price": 10354709350,
+ "price": 10510933888,
+ "change": 86017139,
+ "change_percent": 0.83,
+ "day_high": 10571982122,
+ "day_low": 10393506162,
+ "prev_price": 10424916749,
  "source": "tgju+toman",
- "updated_at": "2026-12-31T03:52:19.969Z",
+ "updated_at": "2026-12-31T11:59:31.801Z",
  "is_stale": false,
- "generated_at": "2026-12-31T03:52:19.969Z"
+ "generated_at": "2026-12-31T11:59:31.801Z"
 }
