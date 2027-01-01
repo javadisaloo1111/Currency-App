@@ -1,13 +1,13 @@
 {
  "status": "ok",
  "version": "1.0.0",
- "time": "2027-01-01T08:01:41.574Z",
+ "time": "2027-01-01T16:37:11.036Z",
  "is_stale": false,
  "cache": {
   "assets": 18,
   "fresh": 19,
   "stale": 0,
-  "last_success_at": "2027-01-01T08:01:41.574Z"
+  "last_success_at": "2027-01-01T16:37:11.036Z"
  },
  "sources": [
   {
@@ -15,7 +15,7 @@
    "status": "up",
    "host": "https://call5.tgju.org",
    "priority": 1,
-   "response_ms": 1290,
+   "response_ms": 750,
    "error": null
   },
   {
